@@ -1,12 +1,5 @@
 The tree farm will farm trees in the following pattern:
-
-XXOOOXX
-XXOOOXX
-OOOOOOO
-OOOTOOO
-OOOOOOO
-XXOOOXX
-XXOOOXX,
+[INSERT SCREENSHOT]
 
 Where X is a sapling, O is open and T is the farm.
 
