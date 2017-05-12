@@ -4,5 +4,5 @@ This mod will add simple random stuff to the game. Do not concern yourself about
 STILL UNDER CONSTRUCTION
 ## What is in the mod?
 Well there are a few different things, and there are many more things planned. The existing features are:
-* A [Tree Farm](https://github.com/bluemonster122/SimpleThings/wiki/Tree-Farm)
+* A [Tree Farm](Tree-Farm)
 * A [Cobblestone Generator]()
