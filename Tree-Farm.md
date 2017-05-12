@@ -1,6 +1,7 @@
 # Tree Farm
 The tree farm will farm trees in the following pattern:
-[INSERT SCREENSHOT]
+
+![Example Demo](http://i.imgur.com/yHirfat.png)
 
 It has a recipe as such:
 
