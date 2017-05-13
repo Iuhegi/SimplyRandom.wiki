@@ -6,3 +6,5 @@ The tree farm will farm trees in the following pattern:
 It has a recipe as such:
 
 ![Recipe Image](http://i.imgur.com/bwadfvd.png)
+
+You can use any saplings
