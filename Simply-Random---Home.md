@@ -1,10 +1,2 @@
-# This is the Wiki for Simple Random Stuff.
-## Introduction
-This mod will add simple random stuff to the game. Do not concern yourself about things getting complicated, as everything is stripped down to be a simple as possible.
-STILL UNDER CONSTRUCTION
-## What is in the mod?
-Well there are a few different things, and there are many more things planned. The existing features are:
-* A [Tree Farm](Tree-Farm)
-* A [Cobblestone Generator](Cobblestone-Generator)
-* A [Generators](Generators)
-* The [Overlay](Overlay)
+# Sorry
+![Wiki under construction](https://upload.wikimedia.org/wikipedia/en/1/1d/Page_Under_Construction.png)
